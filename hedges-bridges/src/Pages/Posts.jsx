@@ -1,5 +1,5 @@
 import React from 'react'
-import ManageAll from '../Components/manageAll'
+import ManageAll from '../Components/ManageAll'
 
 const Posts = () => {
   return (
