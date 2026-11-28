@@ -13,7 +13,7 @@ import Posts from "./Pages/Posts";
 import Archive from "./Pages/Archive"
 import './Styles/pages.css'
 import Footer from "./Footer/Footer";
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
+import { BrowserRouter as Router, Navigate, Route, Routes } from 'react-router-dom'
 
 function App() {
     return (
@@ -23,6 +23,7 @@ function App() {
                 <Nav />
                 <main className="mainContent">
                     <Routes>
+                        <Route path='/' element={<Home />} />
                         <Route path='/Home' element={<Home />} />
                         <Route path='/About' element={<About />} />
                         <Route path='/Service' element={<Service />} />
@@ -35,6 +36,7 @@ function App() {
                         <Route path='/Login' element={<Login/>}/>
                         <Route path='/Archive' element={<Archive/>}/>
                         <Route path='/Posts' element = {<Posts/>}/>
+                        <Route path='*' element={<Navigate to='/' replace />} />
                     </Routes>
                 </main>
                 <Footer />

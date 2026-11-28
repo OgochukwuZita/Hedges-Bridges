@@ -19,16 +19,13 @@ html {
 
 .mainContent {
     flex-grow: 1;
-    padding-bottom: 2.5rem;
 }
 
 .content {
     display: flex;
     flex-direction: column;
-    width: 100vw;
-    min-height: 100vh;
+    width: 100%;
     margin: 0;
-    overflow: scroll;
 }
 
 .innerContainer {
